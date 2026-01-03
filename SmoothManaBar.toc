@@ -1,0 +1,8 @@
+## Interface: 11506
+## Title: Smooth Mana Bar
+## Notes: Smooth mana bar with spirit tick, shift cost, and cast preview for druids
+## Author: LazyLoafs
+## Version: 1.0.0
+## SavedVariables: SmoothManaBarDB
+
+SmoothManaBar.lua
